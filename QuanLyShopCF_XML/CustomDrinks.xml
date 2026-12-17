@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomDrinks>
+  <CustomDrink maDNA="DNA001">
+    <TenCongThuc>Espresso Kem Cheese Yến Mạch</TenCongThuc>
+    <KhachHang>Anh Minh (VIP)</KhachHang>
+    <NgayTao>2026-12-04T09:30:00+07:00</NgayTao>
+    <Nen maBase="ESP">
+      <TenBase>Espresso</TenBase>
+      <GiaBase>28000</GiaBase>
+    </Nen>
+    <TuyChinh>
+      <Size>L</Size>
+      <MucDuong>50%</MucDuong>
+      <MucDa>Ít đá</MucDa>
+    </TuyChinh>
+    <Toppings>
+      <Topping ma="KEM" gia="10000" calo="145" caffeine="0">Kem cheese muối biển</Topping>
+      <Topping ma="OAT" gia="10000" calo="75" caffeine="0">Sữa yến mạch</Topping>
+      <Topping ma="SHOT" gia="12000" calo="10" caffeine="75">Thêm 1 Shot Espresso</Topping>
+    </Toppings>
+    <DinhDuong>
+      <TongCalo>309</TongCalo>
+      <TongCaffeine>170</TongCaffeine>
+      <CanhBao>Caffeine cao (170 mg) - Giúp tỉnh táo mạnh, hạn chế uống muộn</CanhBao>
+    </DinhDuong>
+    <GiaBan>72000</GiaBan>
+  </CustomDrink>
+  <CustomDrink maDNA="DNA002">
+    <TenCongThuc>Matcha Latte Trân Châu Ít Ngọt</TenCongThuc>
+    <KhachHang>Chị Thảo</KhachHang>
+    <NgayTao>2026-12-05T14:15:00+07:00</NgayTao>
+    <Nen maBase="MAT">
+      <TenBase>Matcha Nhật Bản</TenBase>
+      <GiaBase>32000</GiaBase>
+    </Nen>
+    <TuyChinh>
+      <Size>M</Size>
+      <MucDuong>30%</MucDuong>
+      <MucDa>Vừa đá</MucDa>
+    </TuyChinh>
+    <Toppings>
+      <Topping ma="TCD" gia="7000" calo="110" caffeine="0">Trân châu đen</Topping>
+      <Topping ma="KEM" gia="10000" calo="145" caffeine="0">Kem cheese muối biển</Topping>
+    </Toppings>
+    <DinhDuong>
+      <TongCalo>355</TongCalo>
+      <TongCaffeine>60</TongCaffeine>
+      <CanhBao>Mức caffeine vừa phải (60 mg) · Năng lượng khá cao (355 kcal)</CanhBao>
+    </DinhDuong>
+    <GiaBan>55000</GiaBan>
+  </CustomDrink>
+  <CustomDrink maDNA="DNA003">
+    <TenCongThuc>Trà Ô Long Thạch Dừa Thanh Mát</TenCongThuc>
+    <KhachHang>Bạn Huyền</KhachHang>
+    <NgayTao>2026-12-06T16:40:00+07:00</NgayTao>
+    <Nen maBase="OLO">
+      <TenBase>Trà Ô Long ủ lạnh</TenBase>
+      <GiaBase>26000</GiaBase>
+    </Nen>
+    <TuyChinh>
+      <Size>M</Size>
+      <MucDuong>30%</MucDuong>
+      <MucDa>Nhiều đá</MucDa>
+    </TuyChinh>
+    <Toppings>
+      <Topping ma="TDG" gia="6000" calo="45" caffeine="0">Thạch dừa giòn</Topping>
+      <Topping ma="TC3Q" gia="8000" calo="85" caffeine="0">Trân châu trắng 3Q</Topping>
+    </Toppings>
+    <DinhDuong>
+      <TongCalo>185</TongCalo>
+      <TongCaffeine>40</TongCaffeine>
+      <CanhBao>Cân bằng lành mạnh (185 kcal · 40 mg caffeine)</CanhBao>
+    </DinhDuong>
+    <GiaBan>46000</GiaBan>
+  </CustomDrink>
+</CustomDrinks>

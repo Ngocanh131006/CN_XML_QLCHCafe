@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="CustomDrinks">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="CustomDrink" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TenCongThuc" type="xs:string" />
+              <xs:element name="KhachHang" type="xs:string" />
+              <xs:element name="NgayTao" type="xs:string" />
+              <xs:element name="Nen">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="TenBase" type="xs:string" />
+                    <xs:element name="GiaBase" type="xs:decimal" />
+                  </xs:sequence>
+                  <xs:attribute name="maBase" type="xs:string" use="required" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="TuyChinh">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Size" type="xs:string" />
+                    <xs:element name="MucDuong" type="xs:string" />
+                    <xs:element name="MucDa" type="xs:string" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Toppings">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Topping" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:simpleContent>
+                          <xs:extension base="xs:string">
+                            <xs:attribute name="ma" type="xs:string" use="required" />
+                            <xs:attribute name="gia" type="xs:decimal" use="required" />
+                            <xs:attribute name="calo" type="xs:integer" use="required" />
+                            <xs:attribute name="caffeine" type="xs:integer" use="required" />
+                          </xs:extension>
+                        </xs:simpleContent>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="DinhDuong">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="TongCalo" type="xs:integer" />
+                    <xs:element name="TongCaffeine" type="xs:integer" />
+                    <xs:element name="CanhBao" type="xs:string" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="GiaBan" type="xs:decimal" />
+            </xs:sequence>
+            <xs:attribute name="maDNA" type="xs:string" use="required" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
