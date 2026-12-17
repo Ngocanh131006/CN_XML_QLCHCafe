@@ -1,0 +1,113 @@
+<?xml version="1.0" standalone="yes"?>
+<ThucUongs>
+  <ThucUong>
+    <maTU>TU001</maTU>
+    <tenTU>Cà phê đen</tenTU>
+    <gia>30000</gia>
+    <maDM>DM001</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU002</maTU>
+    <tenTU>Cà phê sữa</tenTU>
+    <gia>35000</gia>
+    <maDM>DM001</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU003</maTU>
+    <tenTU>Sinh tố dâu</tenTU>
+    <gia>32000</gia>
+    <maDM>DM002</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU004</maTU>
+    <tenTU>Sinh tố chuối</tenTU>
+    <gia>32000</gia>
+    <maDM>DM002</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU005</maTU>
+    <tenTU>Trà sữa truyền thống</tenTU>
+    <gia>25000</gia>
+    <maDM>DM003</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU006</maTU>
+    <tenTU>Trà sữa matcha</tenTU>
+    <gia>27000</gia>
+    <maDM>DM003</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU007</maTU>
+    <tenTU>Nước ép cam</tenTU>
+    <gia>18000</gia>
+    <maDM>DM006</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU008</maTU>
+    <tenTU>Nước ép táo</tenTU>
+    <gia>20000</gia>
+    <maDM>DM006</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU009</maTU>
+    <tenTU>Sữa chua dẻo</tenTU>
+    <gia>22000</gia>
+    <maDM>DM008</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+  <ThucUong>
+    <maTU>TU010</maTU>
+    <tenTU>Cocktail trái cây</tenTU>
+    <gia>45000</gia>
+    <maDM>DM007</maDM>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+    <trangThai>Còn hàng</trangThai>
+  </ThucUong>
+</ThucUongs>
