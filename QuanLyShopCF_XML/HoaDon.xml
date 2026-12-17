@@ -1,0 +1,103 @@
+<?xml version="1.0" standalone="yes"?>
+<HoaDons>
+  <HoaDon>
+    <maHD>HD001</maHD>
+    <ngaytao>2026-10-15T09:15:00+07:00</ngaytao>
+    <maUser>NV001</maUser>
+    <ghiChu>Giao hàng tận nơi</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD002</maHD>
+    <ngaytao>2026-11-10T10:30:00+07:00</ngaytao>
+    <maUser>NV002</maUser>
+    <ghiChu>Khách đến tại quán</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD003</maHD>
+    <ngaytao>2026-11-25T08:45:00+07:00</ngaytao>
+    <maUser>NV003</maUser>
+    <ghiChu>Giao hàng tại quán</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD004</maHD>
+    <ngaytao>2026-12-01T14:20:00+07:00</ngaytao>
+    <maUser>NV004</maUser>
+    <ghiChu>Khách yêu cầu ít đá</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD005</maHD>
+    <ngaytao>2026-12-02T11:00:00+07:00</ngaytao>
+    <maUser>NV005</maUser>
+    <ghiChu>Giao hàng tận nơi</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD006</maHD>
+    <ngaytao>2026-12-03T15:10:00+07:00</ngaytao>
+    <maUser>NV006</maUser>
+    <ghiChu>Thêm món tráng miệng</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD007</maHD>
+    <ngaytao>2026-12-04T16:30:00+07:00</ngaytao>
+    <maUser>NV007</maUser>
+    <ghiChu>Khách đến tại quán</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD008</maHD>
+    <ngaytao>2026-12-05T09:00:00+07:00</ngaytao>
+    <maUser>NV008</maUser>
+    <ghiChu>Giao hàng tận nơi</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD009</maHD>
+    <ngaytao>2026-12-05T13:45:00+07:00</ngaytao>
+    <maUser>AD002</maUser>
+    <ghiChu>Khách yêu cầu nhanh</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+  <HoaDon>
+    <maHD>HD010</maHD>
+    <ngaytao>2026-12-06T14:41:27+07:00</ngaytao>
+    <maUser>NV001</maUser>
+    <ghiChu>Thêm nước ép</ghiChu>
+    <tinhTrang>Hoàn thành</tinhTrang>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </HoaDon>
+</HoaDons>
