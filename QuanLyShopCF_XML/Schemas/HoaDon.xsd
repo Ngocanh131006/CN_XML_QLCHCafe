@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="HoaDons">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="HoaDon" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="maHD" type="xs:string" />
+              <xs:element name="ngaytao" type="xs:string" />
+              <xs:element name="maUser" type="xs:string" />
+              <xs:element name="ghiChu" type="xs:string" minOccurs="0" />
+              <xs:element name="tinhTrang" type="xs:string" />
+              <xs:element name="nguoiThem" type="xs:string" minOccurs="0" />
+              <xs:element name="ngaySua" type="xs:string" minOccurs="0" />
+              <xs:element name="nguoiSua" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
