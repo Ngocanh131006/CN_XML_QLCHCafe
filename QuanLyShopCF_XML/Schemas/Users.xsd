@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="Userss">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Users" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="maUser" type="xs:string" />
+              <xs:element name="tenUser" type="xs:string" />
+              <xs:element name="tenDN" type="xs:string" />
+              <xs:element name="matkhau" type="xs:string" />
+              <xs:element name="LoaiUser" type="xs:string" />
+              <xs:element name="ngaysinh" type="xs:string" />
+              <xs:element name="gioitinh" type="xs:string" />
+              <xs:element name="diachi" type="xs:string" />
+              <xs:element name="email" type="xs:string" />
+              <xs:element name="sdt" type="xs:string" />
+              <xs:element name="ngayThem" type="xs:string" />
+              <xs:element name="nguoiThem" type="xs:string" />
+              <xs:element name="ngaySua" type="xs:string" minOccurs="0" />
+              <xs:element name="nguoiSua" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

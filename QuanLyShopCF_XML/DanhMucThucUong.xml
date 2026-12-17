@@ -1,0 +1,93 @@
+<?xml version="1.0" standalone="yes"?>
+<DanhMucThucUongs>
+  <DanhMucThucUong>
+    <maDM>DM001</maDM>
+    <tenDM>Cà phê</tenDM>
+    <mota>Các loại cà phê thơm ngon</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM002</maDM>
+    <tenDM>Sinh tố</tenDM>
+    <mota>Các loại sinh tố trái cây bổ dưỡng</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM003</maDM>
+    <tenDM>Trà sữa</tenDM>
+    <mota>Trà sữa các loại thạch và topping</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM004</maDM>
+    <tenDM>Nhâm nhi</tenDM>
+    <mota>Trà, nước ép, bánh ngọt</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM005</maDM>
+    <tenDM>Sữa tươi</tenDM>
+    <mota>Sữa tươi các loại</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM006</maDM>
+    <tenDM>Nước ép</tenDM>
+    <mota>Nước ép hoa quả tươi</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM007</maDM>
+    <tenDM>Cocktail</tenDM>
+    <mota>Cocktail các loại</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM008</maDM>
+    <tenDM>Sữa chua</tenDM>
+    <mota>Sữa chua trái cây tươi</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM009</maDM>
+    <tenDM>Bia</tenDM>
+    <mota>Bia các loại</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+  <DanhMucThucUong>
+    <maDM>DM010</maDM>
+    <tenDM>Khác</tenDM>
+    <mota>Món uống khác</mota>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </DanhMucThucUong>
+</DanhMucThucUongs>

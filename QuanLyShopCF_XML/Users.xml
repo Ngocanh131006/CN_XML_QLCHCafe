@@ -1,0 +1,163 @@
+<?xml version="1.0" standalone="yes"?>
+<Userss>
+  <Users>
+    <maUser>AD001</maUser>
+    <tenUser>Đỗ Thị Thùy Trang</tenUser>
+    <tenDN>thuytrang</tenDN>
+    <matkhau>admin123</matkhau>
+    <LoaiUser>Admin</LoaiUser>
+    <ngaysinh>2004-05-12T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nữ</gioitinh>
+    <diachi>Hải Châu, Đà Nẵng</diachi>
+    <email>thuytrang@at206coffee.vn</email>
+    <sdt>0905123456</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>AD002</maUser>
+    <tenUser>Nguyễn Thị Ngọc Anh</tenUser>
+    <tenDN>ngocanh</tenDN>
+    <matkhau>admin123</matkhau>
+    <LoaiUser>Admin</LoaiUser>
+    <ngaysinh>2004-08-20T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nữ</gioitinh>
+    <diachi>Thanh Khê, Đà Nẵng</diachi>
+    <email>ngocanh@at206coffee.vn</email>
+    <sdt>0905654321</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV001</maUser>
+    <tenUser>Trần Quốc Bảo</tenUser>
+    <tenDN>quocbao</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2002-03-14T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nam</gioitinh>
+    <diachi>Sơn Trà, Đà Nẵng</diachi>
+    <email>quocbao@at206coffee.vn</email>
+    <sdt>0935111222</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV002</maUser>
+    <tenUser>Lê Ngọc Khánh Vy</tenUser>
+    <tenDN>khanhvy</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2003-07-22T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nữ</gioitinh>
+    <diachi>Hội An, Quảng Nam</diachi>
+    <email>khanhvy@at206coffee.vn</email>
+    <sdt>0914222333</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV003</maUser>
+    <tenUser>Phạm Gia Huy</tenUser>
+    <tenDN>giahuy</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2001-11-05T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nam</gioitinh>
+    <diachi>TP Huế, Thừa Thiên Huế</diachi>
+    <email>giahuy@at206coffee.vn</email>
+    <sdt>0978333444</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV004</maUser>
+    <tenUser>Võ Thị Minh Thư</tenUser>
+    <tenDN>minhthu</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2003-01-19T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nữ</gioitinh>
+    <diachi>Cẩm Lệ, Đà Nẵng</diachi>
+    <email>minhthu@at206coffee.vn</email>
+    <sdt>0989444555</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV005</maUser>
+    <tenUser>Huỳnh Nhật Nam</tenUser>
+    <tenDN>nhatnam</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2002-09-30T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nam</gioitinh>
+    <diachi>TP Quảng Ngãi</diachi>
+    <email>nhatnam@at206coffee.vn</email>
+    <sdt>0932555666</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV006</maUser>
+    <tenUser>Bùi Thanh Thảo</tenUser>
+    <tenDN>thanhthao</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2004-04-08T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nữ</gioitinh>
+    <diachi>Liên Chiểu, Đà Nẵng</diachi>
+    <email>thanhthao@at206coffee.vn</email>
+    <sdt>0965666777</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV007</maUser>
+    <tenUser>Đặng Minh Khôi</tenUser>
+    <tenDN>minhkhoi</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2001-06-27T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nam</gioitinh>
+    <diachi>Quy Nhơn, Bình Định</diachi>
+    <email>minhkhoi@at206coffee.vn</email>
+    <sdt>0945777888</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Đỗ Thị Thùy Trang</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+  <Users>
+    <maUser>NV008</maUser>
+    <tenUser>Ngô Bảo Trâm</tenUser>
+    <tenDN>baotram</tenDN>
+    <matkhau>password123</matkhau>
+    <LoaiUser>Nhân viên</LoaiUser>
+    <ngaysinh>2003-10-15T00:00:00+07:00</ngaysinh>
+    <gioitinh>Nữ</gioitinh>
+    <diachi>Ngũ Hành Sơn, Đà Nẵng</diachi>
+    <email>baotram@at206coffee.vn</email>
+    <sdt>0916888999</sdt>
+    <ngayThem>2026-10-01T08:00:00+07:00</ngayThem>
+    <nguoiThem>Nguyễn Thị Ngọc Anh</nguoiThem>
+    <ngaySua>1900-01-01T00:00:00+07:00</ngaySua>
+    <nguoiSua></nguoiSua>
+  </Users>
+</Userss>
