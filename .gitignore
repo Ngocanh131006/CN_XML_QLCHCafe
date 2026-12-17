@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+*.exe
+*.pdb
+!QuanLyShopCF_XML/Lib/*.dll
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.cache
+
+# Temporary Word / Office lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
